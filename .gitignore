@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Backups / temp
+*.bak
+*.tmp
+*.log
+
+# Python (not used)
+.venv/
+
+# LaTeX build files (if report is inside project)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk

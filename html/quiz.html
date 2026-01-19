@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Web - Mahdi Maraoui</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner navbar">
+      <div class="nav-left">
+        <a class="brand" href="../index.html">Mahdi <span>Maraoui</span></a>
+      </div>
+      <div class="nav-right">
+        <nav id="site-nav" class="site-nav">
+          <ul class="nav-list">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="matieres.html">Matières</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="temoignage-iit.html">Témoignage IIT</a></li>
+        <li><a href="quiz.html" class="active">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container-wide">
+      <h1>Quiz HTML / CSS / JavaScript</h1>
+      <p class="quiz-intro">Répondez aux 12 questions. Le résultat s'affiche sans recharger la page.</p>
+    </section>
+
+    <section class="quiz-layout container-wide">
+      <article class="panel quiz-panel quiz-panel--questions">
+        <h2>Questions</h2>
+        <form id="quiz-form">
+          <fieldset class="question-block">
+            <legend>1) Que signifie HTML ?</legend>
+            <label class="option-row"><input type="radio" name="q1" value="a"> HighText Markup Language</label>
+            <label class="option-row"><input type="radio" name="q1" value="b"> HyperText Markup Language</label>
+            <label class="option-row"><input type="radio" name="q1" value="c"> HyperText Markdown Language</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>2) Quelle balise crée un lien ?</legend>
+            <label class="option-row"><input type="radio" name="q2" value="a"> &lt;link&gt;</label>
+            <label class="option-row"><input type="radio" name="q2" value="b"> &lt;url&gt;</label>
+            <label class="option-row"><input type="radio" name="q2" value="c"> &lt;a&gt;</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>3) Quel élément contient les métadonnées ?</legend>
+            <label class="option-row"><input type="radio" name="q3" value="a"> &lt;head&gt;</label>
+            <label class="option-row"><input type="radio" name="q3" value="b"> &lt;body&gt;</label>
+            <label class="option-row"><input type="radio" name="q3" value="c"> &lt;section&gt;</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>4) À quoi sert le CSS ?</legend>
+            <label class="option-row"><input type="radio" name="q4" value="a"> Ajouter des bases de données</label>
+            <label class="option-row"><input type="radio" name="q4" value="b"> Styliser une page web</label>
+            <label class="option-row"><input type="radio" name="q4" value="c"> Compiler du code</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>5) Quelle propriété change la couleur du texte ?</legend>
+            <label class="option-row"><input type="radio" name="q5" value="a"> color</label>
+            <label class="option-row"><input type="radio" name="q5" value="b"> background</label>
+            <label class="option-row"><input type="radio" name="q5" value="c"> margin</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>6) Comment sélectionner une classe en CSS ?</legend>
+            <label class="option-row"><input type="radio" name="q6" value="a"> #nomClasse</label>
+            <label class="option-row"><input type="radio" name="q6" value="b"> nomClasse</label>
+            <label class="option-row"><input type="radio" name="q6" value="c"> .nomClasse</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>7) Quel est le rôle principal de JavaScript ?</legend>
+            <label class="option-row"><input type="radio" name="q7" value="a"> Créer des tableaux</label>
+            <label class="option-row"><input type="radio" name="q7" value="b"> Rendre la page interactive</label>
+            <label class="option-row"><input type="radio" name="q7" value="c"> Styliser le texte</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>8) Quelle méthode sélectionne un élément par id ?</legend>
+            <label class="option-row"><input type="radio" name="q8" value="a"> document.getElementById()</label>
+            <label class="option-row"><input type="radio" name="q8" value="b"> document.getElementsByClass()</label>
+            <label class="option-row"><input type="radio" name="q8" value="c"> document.querySelectorAllId()</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>9) Quelle méthode ajoute un événement ?</legend>
+            <label class="option-row"><input type="radio" name="q9" value="a"> addClass()</label>
+            <label class="option-row"><input type="radio" name="q9" value="b"> addClick()</label>
+            <label class="option-row"><input type="radio" name="q9" value="c"> addEventListener()</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>10) À quoi sert la balise &lt;form&gt; ?</legend>
+            <label class="option-row"><input type="radio" name="q10" value="a"> Afficher une image</label>
+            <label class="option-row"><input type="radio" name="q10" value="b"> Envoyer des données</label>
+            <label class="option-row"><input type="radio" name="q10" value="c"> Créer un tableau</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>11) À quoi correspond la balise &lt;main&gt; ?</legend>
+            <label class="option-row"><input type="radio" name="q11" value="a"> Contenu principal</label>
+            <label class="option-row"><input type="radio" name="q11" value="b"> Barre de navigation</label>
+            <label class="option-row"><input type="radio" name="q11" value="c"> Pied de page</label>
+          </fieldset>
+
+          <fieldset class="question-block">
+            <legend>12) À quoi sert la balise &lt;footer&gt; ?</legend>
+            <label class="option-row"><input type="radio" name="q12" value="a"> Contenu principal</label>
+            <label class="option-row"><input type="radio" name="q12" value="b"> Section d'articles</label>
+            <label class="option-row"><input type="radio" name="q12" value="c"> Informations de bas de page</label>
+          </fieldset>
+
+          <button type="submit">Valider le quiz</button>
+        </form>
+      </article>
+
+      <article class="panel quiz-panel quiz-panel--info">
+        <h2>Panneau d'information</h2>
+        <p>Choisissez une réponse pour chaque question, puis cliquez sur “Valider le quiz”.</p>
+        <p class="quiz-progress"><strong>Progression :</strong> <span id="quiz-progress">0</span>/12 répondues</p>
+        <div id="quiz-result"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Mahdi Maraoui</p>
+  </footer>
+
+  <script src="../js/quiz.js"></script>
+</body>
+</html>
